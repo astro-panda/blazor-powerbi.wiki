@@ -1,4 +1,4 @@
-## Before you write any code🟢
+## Before you write any code 🟢
 
 ### Create an Azure AD App Registration
 
@@ -15,7 +15,7 @@
 ### Power BI Service Workspace Settings
 
 
-## Install the Package
+## Install the Package 📦
 
 From the Visual Studio Package Manager Console
 ```pwsh
@@ -27,9 +27,9 @@ or from the .NET CLI
 dotnet add package AstroPanda.Blazor.PowerBI
 ```
 
-## `index.html` Edits
+## `index.html` Edits ✏️
 
-## Set Configuration
+## Set Configuration ⚒️
 
 
 ```json
