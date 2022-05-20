@@ -54,3 +54,5 @@ dotnet add package AstroPanda.Blazor.PowerBI
     }
   }
 ```
+
+## Embed a Report 📊
